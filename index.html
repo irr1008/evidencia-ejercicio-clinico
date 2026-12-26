@@ -31,7 +31,39 @@ footer{text-align:center;margin-top:32px;font-size:12px}
 <nav><input id="q" type="search" aria-label="Buscar estudios" placeholder="Buscar por autor, título, revista o tema...">
 <select id="postFilter" aria-label="Publicación"><option value="">Todas las publicaciones</option></select></nav>
 <main id="list" aria-live="polite"></main>
-<footer>Divulgación educativa basada en evidencia científica. No sustituye el consejo médico individual.</footer>
+<aside id="consent" hidden style="border:1px solid #346454;border-radius:14px;padding:16px;margin-top:24px;font-size:14px">
+¿Nos ayudas a mejorar el archivo? Si aceptas, guardaremos un identificador aleatorio en este navegador y registraremos en Supabase (UE) la fecha, las visitas y los clics por artículo y destino durante un máximo de 365 días de actividad. Puedes cambiar de opinión en el pie de página.
+<p><input type="button" style="min-width:auto" value="Aceptar" id="yes"> <input type="button" style="min-width:auto" value="Rechazar" id="no"></p></aside>
+<footer>Divulgación educativa basada en evidencia científica. No sustituye el consejo médico individual.<br>
+<button id="prefs" style="background:none;border:none;color:#6ef24b;cursor:pointer">Preferencias de analítica</button></footer>
+<script src="api.js"></script>
+<script>
+(()=>{
+ const box=document.querySelector('#consent'), key='evidencia:medicion:v1';
+ let counted=false;
+ function send(e,t){
+   try{
+     const v=localStorage.getItem(key);
+     if(!v||v==='no'||(t==='vista'&&counted))return;
+     if(t==='vista')counted=true;
+     api('rest/v1/rpc/registrar',{v,e,t}).catch(()=>{});
+   }catch{}
+ }
+ document.querySelector('#prefs').onclick=()=>box.hidden=false;
+ function choose(ok){
+   localStorage.setItem(key,ok?(localStorage.getItem(key)?.length===36?localStorage.getItem(key):crypto.randomUUID()):'no');
+   box.hidden=true; if(ok)send('','vista');
+ }
+ document.querySelector('#yes').onclick=()=>choose(true);
+ document.querySelector('#no').onclick=()=>choose(false);
+ function click(ev){
+   const a=ev.target.closest('a[data-pmid]');
+   if(a&&(ev.type==='click'||ev.button===1))send(a.dataset.pmid,a.textContent==='DOI'?'DOI':'PubMed');
+ }
+ document.addEventListener('click',click);document.addEventListener('auxclick',click);
+ box.hidden=!!localStorage.getItem(key);send('','vista');
+})();
+</script>
 <script>
 const qEl=document.querySelector('#q'), filter=document.querySelector('#postFilter'), list=document.querySelector('#list');
 function add(parent,tag,value){
@@ -56,7 +88,7 @@ fetch('./estudios.json',{cache:'no-store'}).then(r=>r.json()).then(studies=>{
       add(card,'p',s.summary);
       function link(label,url){
         if(!/^https:\/\//i.test(url)) return;
-        Object.assign(add(card,'a',label),{href:url,target:'_blank',rel:'noopener'});
+        Object.assign(add(card,'a',label),{href:url,target:'_blank',rel:'noopener'}).dataset.pmid=s.pmid;
       }
       if(/^[1-9]\d*$/.test(String(s.pmid))) link('Ver en PubMed','https://pubmed.ncbi.nlm.nih.gov/'+s.pmid+'/');
       if(s.doi) link('DOI','https://doi.org/'+s.doi);
