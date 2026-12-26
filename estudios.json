@@ -2,13 +2,13 @@
   {
     "id": "izquierdo-2026-htn",
     "post": "Hipertensión y prescripción de ejercicio",
-    "authors": "Izquierdo et al.",
+    "authors": "Etayo-Urtasun, Sáez de Asteasu e Izquierdo",
     "year": 2026,
     "title": "Additional blood-pressure-lowering effect of exercise in adults on stable antihypertensive medication: a systematic review and meta-analysis of randomised controlled trials",
-    "journal": "Hypertension",
-    "pmid": "",
-    "doi": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "journal": "Hypertension Research",
+    "pmid": "42642628",
+    "doi": "10.1038/s41440-026-02784-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42642628/",
     "summary": "Meta-análisis sobre el efecto adicional del ejercicio en adultos con medicación antihipertensiva estable; en el carrusel se citan reducciones medias de -7,9 mmHg en PAS y -4,4 mmHg en PAD."
   },
   {
@@ -18,9 +18,9 @@
     "year": 2023,
     "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials",
     "journal": "British Journal of Sports Medicine",
-    "pmid": "",
-    "doi": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "pmid": "37491419",
+    "doi": "10.1136/bjsports-2022-106503",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37491419/",
     "summary": "Revisión en red de ensayos aleatorizados que respalda el entrenamiento aeróbico, de fuerza e isométrico para reducir la presión arterial en reposo."
   }
 ]

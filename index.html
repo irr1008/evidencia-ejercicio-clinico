@@ -58,7 +58,7 @@ fetch('./estudios.json',{cache:'no-store'}).then(r=>r.json()).then(studies=>{
         if(!/^https:\/\//i.test(url)) return;
         Object.assign(add(card,'a',label),{href:url,target:'_blank',rel:'noopener'});
       }
-      if(s.url) link('Ver en PubMed',s.url);
+      if(/^[1-9]\d*$/.test(String(s.pmid))) link('Ver en PubMed','https://pubmed.ncbi.nlm.nih.gov/'+s.pmid+'/');
       if(s.doi) link('DOI','https://doi.org/'+s.doi);
     }
     if(!list.children.length) add(list,'article','No hay estudios que coincidan con el filtro.');
