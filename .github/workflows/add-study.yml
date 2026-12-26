@@ -1,0 +1,40 @@
+name: Añadir estudio al repertorio
+on:
+  workflow_dispatch:
+    inputs:
+      estudio:
+        description: Objeto JSON del estudio
+        required: true
+        type: string
+permissions:
+  contents: write
+  pages: write
+jobs:
+  add-study:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar y añadir
+        env:
+          STUDY: ${{ inputs.estudio }}
+        run: |
+          node <<'NODE'
+          const fs = require('fs'), file = 'estudios.json';
+          const studies = JSON.parse(fs.readFileSync(file)), s = JSON.parse(process.env.STUDY);
+          for (const k of ['id','post','title','authors','journal','summary'])
+            if(typeof s[k] !== 'string' || !s[k].trim()) throw Error('Campo inválido: '+k);
+          if(!Number.isInteger(s.year) || studies.some(x=>x.id===s.id)) throw Error('Año inválido o id repetido');
+          if(s.url && new URL(s.url).protocol !== 'https:') throw Error('Usa HTTPS');
+          studies.unshift(s);
+          fs.writeFileSync(file, JSON.stringify(studies,null,2)+'\n');
+          NODE
+      - name: Guardar y actualizar Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Añadir estudio al repertorio' -- estudios.json
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

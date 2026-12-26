@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciencia y Ejercicio Clínico — Archivo de Evidencia</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:960px;padding:32px 20px 64px;background:#071310;color:#f3f7f5;font:16px/1.5 system-ui,sans-serif}
+header,article,input,select{background:#0e221d;border:1px solid #1e463b;border-radius:14px;color:inherit}
+header{padding:24px;margin-bottom:24px;border-radius:16px}
+strong,a,b{color:#6ef24b}
+strong{display:inline-block;padding:4px 10px;border:1px solid;border-radius:999px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:28px;margin:12px 0 8px}
+p,footer,section{color:#a6bfb6;margin:0}
+nav,section{display:flex;flex-wrap:wrap;gap:12px}
+nav{margin-bottom:20px}
+input,select{padding:10px 14px;border-radius:10px;font-size:14px;max-width:100%}
+input{flex:1;min-width:220px}
+article{padding:18px 20px;margin-bottom:14px}
+section{gap:8px;font-size:12px;margin-bottom:8px}
+b{background:rgba(110,242,75,.12);padding:2px 8px;border-radius:6px}
+h2{font-size:16px;margin:0 0 6px}
+article p{font-size:14px;margin-bottom:12px}
+a{font-size:13px;text-decoration:none;margin-right:12px}
+a:hover{text-decoration:underline}
+footer{text-align:center;margin-top:32px;font-size:12px}
+</style>
+<header><strong>Archivo público de evidencia</strong>
+<h1>Ciencia y Ejercicio Clínico</h1>
+<p>Estudios citados en nuestras publicaciones de Instagram para consulta y verificación.</p></header>
+<nav><input id="q" type="search" aria-label="Buscar estudios" placeholder="Buscar por autor, título, revista o tema...">
+<select id="postFilter" aria-label="Publicación"><option value="">Todas las publicaciones</option></select></nav>
+<main id="list" aria-live="polite"></main>
+<footer>Divulgación educativa basada en evidencia científica. No sustituye el consejo médico individual.</footer>
+<script>
+const qEl=document.querySelector('#q'), filter=document.querySelector('#postFilter'), list=document.querySelector('#list');
+function add(parent,tag,value){
+  const el=document.createElement(tag);
+  el.textContent=value;
+  parent.append(el);
+  return el;
+}
+fetch('./estudios.json',{cache:'no-store'}).then(r=>r.json()).then(studies=>{
+  for(const post of new Set(studies.map(s=>s.post).filter(Boolean))) filter.add(new Option(post,post));
+  function render(){
+    list.replaceChildren();
+    for(const s of studies){
+      if(filter.value && filter.value!==s.post) continue;
+      if(!Object.values(s).join(' ').toLowerCase().includes(qEl.value.trim().toLowerCase())) continue;
+      const card=add(list,'article',''), meta=add(card,'section','');
+      add(meta,'b',s.post||'General');
+      add(meta,'span',s.authors+' ('+s.year+')');
+      add(meta,'span','• '+s.journal);
+      if(s.pmid) add(meta,'span','• PMID: '+s.pmid);
+      add(card,'h2',s.title);
+      add(card,'p',s.summary);
+      function link(label,url){
+        if(!/^https:\/\//i.test(url)) return;
+        Object.assign(add(card,'a',label),{href:url,target:'_blank',rel:'noopener'});
+      }
+      if(s.url) link('Ver en PubMed',s.url);
+      if(s.doi) link('DOI','https://doi.org/'+s.doi);
+    }
+    if(!list.children.length) add(list,'article','No hay estudios que coincidan con el filtro.');
+  }
+  qEl.oninput=filter.onchange=render;
+  render();
+}).catch(()=>list.textContent='No se pudo cargar estudios.json.');
+</script>
+</html>
