@@ -1,5 +1,29 @@
 [
   {
+    "id": "gavanda-2025-supervision",
+    "post": "Supervisión profesional y adherencia al ejercicio",
+    "authors": "Gavanda et al.",
+    "year": 2025,
+    "title": "Optimizing Resistance Training Outcomes: Comparing In-Person Supervision, Online Coaching, and Self-Guided Approaches: A Randomized Controlled Trial",
+    "journal": "Journal of Strength and Conditioning Research",
+    "pmid": "40728831",
+    "doi": "10.1519/JSC.0000000000005216",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40728831/",
+    "summary": "Este ensayo aleatorizado comparó tres formas de seguir un programa de fuerza durante 10 semanas. La adherencia fue del 88,2 % con supervisión presencial, del 81,2 % con una aplicación y del 52,2 % con un PDF autoguiado."
+  },
+  {
+    "id": "rodrigues-2026-adherencia",
+    "post": "Supervisión profesional y adherencia al ejercicio",
+    "authors": "Rodrigues et al.",
+    "year": 2026,
+    "title": "Efficacy of Interventions to Promote Exercise Adherence in People With Overweight or Obesity: A Systematic Review",
+    "journal": "Journal of Obesity",
+    "pmid": "41523739",
+    "doi": "10.1155/jobe/4164477",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41523739/",
+    "summary": "En esta revisión de 17 estudios en adultos con sobrepeso u obesidad, los programas en grupo y la supervisión profesional se asociaron con una mayor adherencia al ejercicio. La mayoría de los estudios presentaba un riesgo de sesgo moderado o alto."
+  },
+  {
     "id": "izquierdo-2026-htn",
     "post": "Hipertensión y prescripción de ejercicio",
     "authors": "Etayo-Urtasun, Sáez de Asteasu e Izquierdo",
