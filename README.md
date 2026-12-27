@@ -7,3 +7,4 @@ Repositorio público que reúne los estudios científicos citados en nuestras pu
 2. Pulsa **Run workflow** en main.
 3. Pega un objeto JSON como los de estudios.json, con un id nuevo, y confirma.
 4. La web se actualiza automáticamente con el nuevo estudio.
+5. El link de la web es: https://irr1008.github.io/evidencia-ejercicio-clinico/
