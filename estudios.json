@@ -70,5 +70,77 @@
     "doi": "10.1016/j.maturitas.2026.109132",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42887271/",
     "summary": "Meta-análisis bayesiano de 284 ensayos (18.750 participantes) y diez modalidades de ejercicio. El ejercicio acuático logró la mayor reducción de la presión sistólica (−10,28 mmHg) y el ejercicio mente-cuerpo la mayor de la diastólica (−4,69 mmHg). Las dosis óptimas estimadas fueron de 750 MET-min/semana para el isométrico y 3.600 MET-min/semana para el aeróbico."
+  },
+  {
+    "id": "jones-2025-aha-acc-guideline",
+    "post": "Hipertensión: guía clínica general",
+    "authors": "Jones et al.",
+    "year": 2025,
+    "title": "2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+    "journal": "Journal of the American College of Cardiology",
+    "pmid": "40815242",
+    "doi": "10.1016/j.jacc.2025.05.007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40815242/",
+    "summary": "Guía clínica de las sociedades estadounidenses de cardiología que sustituye a la de 2017. Es la base del carrusel general sobre umbrales, factores de riesgo, comorbilidades, daño orgánico y seguridad en hipertensión."
+  },
+  {
+    "id": "wang-2025-resistance-htn",
+    "post": "Fuerza y resistencia en hipertensión",
+    "authors": "Wang et al.",
+    "year": 2025,
+    "title": "The efficacy of resistance training for the management of hypertension: a systematic review and meta-analysis",
+    "journal": "Postępy w Kardiologii Interwencyjnej (Advances in Interventional Cardiology)",
+    "pmid": "40656166",
+    "doi": "10.5114/aic.2025.151598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40656166/",
+    "summary": "Meta-análisis de 14 ensayos aleatorizados con 676 pacientes hipertensos. El entrenamiento de fuerza redujo la presión sistólica en 8,61 mmHg y la diastólica en 4,57 mmHg frente al control, con beneficios en todos los subgrupos de edad, sexo, duración e IMC."
+  },
+  {
+    "id": "linhares-2026-older-strength",
+    "post": "Fuerza y resistencia en hipertensión",
+    "authors": "Gama Linhares et al.",
+    "year": 2026,
+    "title": "Impact of Strength Training on Blood Pressure in Older Hypertensive Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "journal": "Current Hypertension Reviews",
+    "pmid": "41508975",
+    "doi": "10.2174/0115734021411110251113064207",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41508975/",
+    "summary": "Meta-análisis de 6 ensayos con adultos mayores hipertensos (edad media de 69 años). El entrenamiento de fuerza redujo la presión sistólica en 8,81 mmHg y la diastólica en 4,53 mmHg."
+  },
+  {
+    "id": "peyan-2026-cme-philippines",
+    "post": "Hipertensión y prescripción de ejercicio",
+    "authors": "Pe Yan et al.",
+    "year": 2026,
+    "title": "Aligning Continuing Medical Education with National Health Needs: A Qualitative Analysis of UP Med Webinar Topics and Hospital Admission Patterns in the Philippines",
+    "journal": "Acta Medica Philippina",
+    "pmid": "42199734",
+    "doi": "10.47895/amp.vi0.13718",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42199734/",
+    "summary": "Análisis cualitativo que compara los temas de los webinars de formación médica continuada de UP Med (2015-2024) con las admisiones hospitalarias de PhilHealth. Concluye que los webinars se alinean con las prioridades de salud del país, con lagunas en algunas condiciones. No aporta datos de presión arterial."
+  },
+  {
+    "id": "naci-2019-exercise-vs-drugs",
+    "post": "Pastillas vs. ejercicio",
+    "authors": "Naci et al.",
+    "year": 2019,
+    "title": "How does exercise treatment compare with antihypertensive medications? A network meta-analysis of 391 randomised controlled trials assessing exercise and medication effects on systolic blood pressure",
+    "journal": "British Journal of Sports Medicine",
+    "pmid": "30563873",
+    "doi": "10.1136/bjsports-2018-099921",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30563873/",
+    "summary": "Meta-análisis en red de 391 ensayos (197 de ejercicio y 194 de fármacos). En el conjunto de poblaciones, los fármacos redujeron más la presión sistólica que el ejercicio (diferencia de 3,96 mmHg). En hipertensos, no hubo diferencias detectables entre IECA, ARA-II, betabloqueantes o diuréticos y el ejercicio de resistencia o aeróbico."
+  },
+  {
+    "id": "cornelissen-2013-exercise-bp",
+    "post": "Fuerza y resistencia en hipertensión",
+    "authors": "Cornelissen y Smart",
+    "year": 2013,
+    "title": "Exercise Training for Blood Pressure: A Systematic Review and Meta-analysis",
+    "journal": "Journal of the American Heart Association",
+    "pmid": "",
+    "doi": "10.1161/JAHA.112.004473",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603230/",
+    "summary": "Meta-análisis de más de 5.000 participantes. El entrenamiento aeróbico, el de fuerza dinámico y el isométrico reducen la presión sistólica y la diastólica; el combinado solo reduce la diastólica. Los pocos estudios isométricos sugieren la mayor reducción de la sistólica."
   }
 ]
