@@ -46,5 +46,29 @@
     "doi": "10.1136/bjsports-2022-106503",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37491419/",
     "summary": "Revisión en red de ensayos aleatorizados que respalda el entrenamiento aeróbico, de fuerza e isométrico para reducir la presión arterial en reposo."
+  },
+  {
+    "id": "schneider-2026-abpm",
+    "post": "Hipertensión y prescripción de ejercicio",
+    "authors": "Mallmann Schneider et al.",
+    "year": 2026,
+    "title": "Effects of different exercise training modalities on 24-hour ambulatory blood pressure in adults with hypertension: a network meta-analysis of randomised controlled trials",
+    "journal": "British Journal of Sports Medicine",
+    "pmid": "42120187",
+    "doi": "10.1136/bjsports-2025-111474",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42120187/",
+    "summary": "Meta-análisis en red de 31 ensayos (1.345 participantes) con hipertensión. Frente al grupo control, el entrenamiento combinado, el aeróbico y el HIIT redujeron la presión sistólica de 24 horas en 6,18, 4,73 y 5,71 mmHg respectivamente. Las comparaciones directas entre modalidades no fueron concluyentes."
+  },
+  {
+    "id": "yuan-2026-bayesian-nma",
+    "post": "Hipertensión y prescripción de ejercicio",
+    "authors": "Yuan et al.",
+    "year": 2026,
+    "title": "Optimal exercise modalities and doses for blood pressure management in adults with prehypertension and hypertension: A systematic review and Bayesian network meta-analysis",
+    "journal": "Maturitas",
+    "pmid": "42887271",
+    "doi": "10.1016/j.maturitas.2026.109132",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42887271/",
+    "summary": "Meta-análisis bayesiano de 284 ensayos (18.750 participantes) y diez modalidades de ejercicio. El ejercicio acuático logró la mayor reducción de la presión sistólica (−10,28 mmHg) y el ejercicio mente-cuerpo la mayor de la diastólica (−4,69 mmHg). Las dosis óptimas estimadas fueron de 750 MET-min/semana para el isométrico y 3.600 MET-min/semana para el aeróbico."
   }
 ]
