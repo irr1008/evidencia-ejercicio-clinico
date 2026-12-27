@@ -142,5 +142,53 @@
     "doi": "10.1161/JAHA.112.004473",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603230/",
     "summary": "Meta-análisis de más de 5.000 participantes. El entrenamiento aeróbico, el de fuerza dinámico y el isométrico reducen la presión sistólica y la diastólica; el combinado solo reduce la diastólica. Los pocos estudios isométricos sugieren la mayor reducción de la sistólica."
+  },
+  {
+    "id": "valsalva-pwv-2026",
+    "post": "Valsalva, respiración y fuerza en hipertensión",
+    "authors": "Perry et al.",
+    "year": 2026,
+    "title": "Resistance exercise with combined Valsalva manoeuvre acutely increases carotid-femoral pulse wave velocity in healthy untrained individuals",
+    "journal": "European Journal of Applied Physiology",
+    "pmid": "42213131",
+    "doi": "10.1007/s00421-026-06167-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42213131/",
+    "summary": "Estudio cruzado con 15 adultos sanos sin experiencia en fuerza. La velocidad de onda de pulso carotídeo-femoral aumentó tras el ejercicio de fuerza con maniobra de Valsalva y tras repetir la maniobra sola, pero no tras el mismo ejercicio con respiración pautada. Es un efecto agudo en personas sanas, no en hipertensos."
+  },
+  {
+    "id": "li-2026-isometric-dynamic-older",
+    "post": "Valsalva, respiración y fuerza en hipertensión",
+    "authors": "Li et al.",
+    "year": 2026,
+    "title": "Comparative Effects of Isometric and Dynamic Resistance Training on Blood Pressure in Older Adults With Hypertension: A Systematic Review and Meta-Analysis",
+    "journal": "Journal of Clinical Hypertension",
+    "pmid": "43070368",
+    "doi": "10.1111/jch.70386",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43070368/",
+    "summary": "Meta-análisis de 18 estudios con 712 adultos mayores hipertensos. Ambos tipos de entrenamiento redujeron la presión sistólica en más de 6 mmHg. El isométrico redujo más la diastólica (−3,91 mmHg) y fue superior en la hipertensión aislada; el dinámico fue más beneficioso cuando había otras enfermedades crónicas."
+  },
+  {
+    "id": "chen-2026-peh",
+    "post": "Hipotensión post-ejercicio y fármacos",
+    "authors": "Chen et al.",
+    "year": 2026,
+    "title": "Effects of different types of resistance training on post-exercise hypotension in adults: A systematic review and Bayesian network meta-analysis",
+    "journal": "PLOS ONE",
+    "pmid": "43131259",
+    "doi": "10.1371/journal.pone.0364108",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131259/",
+    "summary": "Meta-análisis en red bayesiano de 23 ensayos. Una sola sesión de fuerza dinámica redujo la presión sistólica unos 6-8 mmHg durante la hora siguiente, sin importar la intensidad. La intensidad moderada fue la más consistente (−7,95 mmHg) y el ejercicio isométrico de baja intensidad no produjo hipotensión. Es una respuesta aguda y no debe extrapolarse a adaptaciones crónicas."
+  },
+  {
+    "id": "bjsm-2026-abpm",
+    "post": "Hipotensión post-ejercicio y fármacos",
+    "authors": "Mallmann Schneider et al.",
+    "year": 2026,
+    "title": "Effects of different exercise training modalities on 24-hour ambulatory blood pressure in adults with hypertension: a network meta-analysis of randomised controlled trials",
+    "journal": "British Journal of Sports Medicine",
+    "pmid": "42120187",
+    "doi": "10.1136/bjsports-2025-111474",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42120187/",
+    "summary": "Meta-análisis en red de 31 ensayos (1.345 participantes) con hipertensión. El entrenamiento combinado, el aeróbico y el HIIT redujeron la presión sistólica de 24 horas en 6,18, 4,73 y 5,71 mmHg frente al control."
   }
 ]
